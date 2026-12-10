@@ -1,5 +1,51 @@
 [
   {
+    "title": "Crafting a research dataset",
+    "date": "2026-12-02",
+    "time": "December 2, 2026, 3–4 pm",
+    "location": "Commons Library Classroom (D112)",
+    "description": "Assembling gathered materials and structured data into a research dataset or database: building a small end-to-end pipeline you can rerun from scratch, iterating from a simple version to a more complete one, and returning to manual review, code review, and recognizing when an AI-assisted approach has gotten away from you.",
+    "tags": ["datasets", "pipelines", "evaluation"],
+    "materials": [
+      { "label": "Slides", "url": "https://slides.com/andrewjanco/crafting-a-research-dataset", "icon": "bi-easel" },
+      { "label": "Open in Colab", "url": "https://colab.research.google.com/drive/1W8jIV0bJfmB6I71Mqu6qpPvKLOvlQzrp", "icon": "bi-google" }
+    ]
+  },
+  {
+    "title": "From images to structured data",
+    "date": "2026-11-11",
+    "time": "November 11, 2026, 3–4 pm",
+    "location": "Commons Library Classroom (D112)",
+    "description": "Turning scans and digitized materials into structured data with OCR and handwritten text recognition, with a focus on evaluation: using the structure itself — agreement across a row, cross-checking a name against a tenure date — to catch errors instead of trusting model output at face value.",
+    "tags": ["ocr", "htr", "evaluation"],
+    "materials": [
+      { "label": "Slides", "url": "https://slides.com/andrewjanco/images-to-data", "icon": "bi-easel" },
+      { "label": "Open in Colab", "url": "https://colab.research.google.com/drive/1Vpt2k9554qjQugaffT0AhEgE2EV7szOE", "icon": "bi-google" }
+    ]
+  },
+  {
+    "title": "Gathering research materials from the Internet",
+    "date": "2026-10-07",
+    "time": "October 7, 2026, 3–4 pm",
+    "location": "Commons Library Classroom (D112)",
+    "description": "Legal, ethical, and reproducible methods for collecting research materials from the web: permissions, privacy, confidentiality and data sovereignty, documenting consent and provenance, and knowing when to read the documentation instead of handing a task to a language model.",
+    "tags": ["web", "data collection", "ethics"],
+    "materials": [
+      { "label": "Slides", "url": "https://slides.com/andrewjanco/data-from-web", "icon": "bi-easel" }
+    ]
+  },
+  {
+    "title": "Getting set up — environments, tools, and avoiding lock-in",
+    "date": "2026-09-21",
+    "time": "September 21, 2026, 3–4 pm",
+    "location": "Commons Library Classroom (D112)",
+    "description": "Setting up a research computing environment with VS Code, Claude Code, and other agentic coding tools. Covered model access options (commercial, enterprise, local and HPC), harness engineering, spec and skills files, MCP, avoiding vendor lock-in, and an evaluation-centric approach to AI-assisted work.",
+    "tags": ["setup", "agents", "tools"],
+    "materials": [
+      { "label": "Slides", "url": "https://slides.com/andrewjanco/harness-engineering", "icon": "bi-easel" }
+    ]
+  },
+  {
     "title": "Multimodal AI — Video and temporal understanding",
     "date": "2026-04-15",
     "time": "April 15, 2026, 3–4 pm",

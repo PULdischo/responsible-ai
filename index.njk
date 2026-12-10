@@ -1,6 +1,12 @@
 ---
 layout: default
 aboutEvent: Responsible AI is a series of workshops that will introduce you to the basics of AI and how it can be used in scholarly research. 
+# Spring 2027 LibCal registration: set an event to true once LibCal approves it.
+registrationLive:
+  feb10: false
+  feb24: false
+  mar24: false
+  apr14: false
 ---
 <!-- ======= Hero Section ======= -->
 <section id="hero">
@@ -29,52 +35,57 @@ aboutEvent: Responsible AI is a series of workshops that will introduce you to t
       <div class="container" data-aos="fade-up">
         <div class="section-header">
           <h2>Schedule</h2>
-          <p>This fall the Responsible AI series follows a single thread from start to finish: building a research dataset with AI assistance. Across four sessions we move from setting up a durable working environment, to gathering materials responsibly, to turning images into structured data, to assembling it all into a pipeline you can rerun and defend. Sessions run in person in the Commons Library Classroom (D112) and online. Materials from previous semesters are in the <a href="#archive" class="scrollto">Past Sessions</a> archive below.</p>
+          <p>This spring the Responsible AI series works with some of the largest open collections available to researchers: nearly a million digitized library books, the National Archives Catalog with links to more than 500 million digitized pages and photographs, and Europeana's fashion collection of more than 860,000 images. Few research projects need everything in them. Each session practices the same pattern: <strong>filter small</strong> using the collection's metadata, <strong>fetch narrow</strong> by downloading only what you selected, <strong>verify</strong> the selection against the materials themselves, and <strong>publish the recipe</strong> so others can rebuild your corpus even when the materials can't be shared. We begin by setting up a system for notes and references to keep track of those choices. Sessions run in person in the Commons Library Classroom (D112) and online. Materials from previous semesters are in the <a href="#archive" class="scrollto">Past Sessions</a> archive below.</p>
         </div>
 
-        
-        
         <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="200">
           <div class="col-lg-9">
 
             <div class="row schedule-item">
-              <div class="col-md-2"><time>September 21, 2026, 3–4 pm</time></div>
+              <div class="col-md-2"><time>February 10, 2027, 3–4 pm</time></div>
               <div class="col-md-10">
-                <h4>Getting set up — environments, tools, and avoiding lock-in</h4>
-                <p>How to set up a research computing environment using VS Code, Claude Code, and other agentic coding tools. We'll also work through the habits that outlast any single tool: keeping an engineering mindset that avoids vendor lock-in, staying in your own environment rather than copy-pasting between a chat window and your terminal, and knowing when to follow a tutorial and when to ask an AI assistant for help.</p>
+                <h4>Managing notes and references with AI</h4>
+                <p>Before gathering anything, set up a place for your research question, your sources, and the decisions that shape a corpus. We'll connect Zotero to an AI assistant through an MCP server, so it can search, cite, and organize the references you already have, and use Obsidian to keep notes and research materials in plain files you own. The goal is a working record of why each item is in your collection and why others were left out.</p>
+                {% if registrationLive.feb10 %}
                 <br>
-                <a href="https://libcal.princeton.edu/event/17407264"><button type="button" class="btn btn-light">Register here</button></a>
-                <a href="https://slides.com/andrewjanco/harness-engineering" target="_blank" rel="noopener"><button type="button" class="btn btn-light"><i class="bi bi-easel"></i> Slides</button></a>
+                <a href="https://libcal.princeton.edu/event/18211927"><button type="button" class="btn btn-light">Register here</button></a>
+                {% endif %}
               </div>
             </div>
 
             <div class="row schedule-item">
-              <div class="col-md-2"><time>October 7, 2026, 3–4 pm</time></div>
+              <div class="col-md-2"><time>February 24, 2027, 3–4 pm</time></div>
               <div class="col-md-10">
-                <h4>Gathering research materials from the Internet</h4>
-                <p>Practical methods for collecting secondary research materials from the web, along with the judgment calls that determine whether a collection is usable and defensible: what you have permission to gather, how to handle privacy, confidentiality, and data sovereignty, and how to document consent and provenance as you go. We'll also practice recognizing when it's faster and more reliable to consult documentation or ask a direct question than to hand a task to a language model.</p>
+                <h4>Institutional Books: a corpus from 947 GB of text</h4>
+                <p>Institutional Books, released by Harvard's Institutional Data Initiative, holds 983,004 public-domain books digitized from Harvard Library. Rather than download it all, we'll query its open metadata file — titles, authors, dates, languages, subjects, OCR quality — to choose the books that fit a question, then fetch only their text. We'll check whether the metadata match holds up in the text itself, and, because the full text can't be redistributed, publish a list of identifiers that lets others rebuild the same corpus.</p>
+                {% if registrationLive.feb24 %}
                 <br>
-                <a href="https://libcal.princeton.edu/event/17407548"><button type="button" class="btn btn-light">Register here</button></a>
+                <a href="https://libcal.princeton.edu/event/18211945"><button type="button" class="btn btn-light">Register here</button></a>
+                {% endif %}
               </div>
             </div>
 
             <div class="row schedule-item">
-              <div class="col-md-2"><time>November 11, 2026, 3–4 pm</time></div>
+              <div class="col-md-2"><time>March 24, 2027, 3–4 pm</time></div>
               <div class="col-md-10">
-                <h4>From images to structured data</h4>
-                <p>Turning scans and digitized materials into structured data using optical character recognition (OCR) and handwritten text recognition (HTR) tools, then focusing on evaluation: using the structure itself — agreement across a row, cross-checking a name against a tenure date — to catch errors instead of trusting model output at face value. This session frames a shift that runs through the whole series: from writing code to reviewing and evaluating what a model produces.</p>
+                <h4>The National Archives Catalog Dataset</h4>
+                <p>The US National Archives has released its catalog as open data, with links to more than 500 million digitized pages and photographs. Archival descriptions are arranged by record group, series, and file, so the route to relevant items often runs through that hierarchy. We'll search a prepared index of the catalog's 19.7 million digitized descriptions to find promising series, keeping to records marked unrestricted, and fetch only their images and OCR. To verify, we'll have a vision-language model read index cards from the Allied art-collecting points into structured records and compare them with the catalog's existing OCR, which keeps the words but loses which value belongs to which field. Because these records name private owners, many of them victims of persecution, we'll also discuss what a published corpus should and should not include.</p>
+                {% if registrationLive.mar24 %}
                 <br>
-                <a href="https://libcal.princeton.edu/event/17407707"><button type="button" class="btn btn-light">Register here</button></a>
+                <a href="https://libcal.princeton.edu/event/18211950"><button type="button" class="btn btn-light">Register here</button></a>
+                {% endif %}
               </div>
             </div>
 
             <div class="row schedule-item">
-              <div class="col-md-2"><time>December 2, 2026, 3–4 pm</time></div>
+              <div class="col-md-2"><time>April 14, 2027, 3–4 pm</time></div>
               <div class="col-md-10">
-                <h4>Crafting a research dataset</h4>
-                <p>Assembling gathered materials and structured data into an actual research dataset or database, building a small end-to-end pipeline you could rerun from scratch, and working iteratively from a simple version to a more complete one rather than trying to get everything right in a single pass. We'll also return to the habits of manual review and code review, and to the harder judgment calls: recognizing when an AI-assisted approach has gotten away from you.</p>
+                <h4>Working with Europeana as Data</h4>
+                <p>Europeana's fashion theme holds more than 860,000 images from museums and archives across Europe. Keyword search finds what catalogers named, not what they saw. We'll build a collection through the Europeana API, keeping only openly licensed items, then search it with image embeddings, which can find the same garment across photographs and fashion plates. To verify, we'll test a vision-language model against the room: who dates a set of fashion images more accurately, and does the model's explanation hold up when the evidence it cites is edited out? We'll close the series by asking what each collection lets you share.</p>
+                {% if registrationLive.apr14 %}
                 <br>
-                <a href="https://libcal.princeton.edu/event/17407761"><button type="button" class="btn btn-light">Register here</button></a>
+                <a href="https://libcal.princeton.edu/event/18211967"><button type="button" class="btn btn-light">Register here</button></a>
+                {% endif %}
               </div>
             </div>
 
